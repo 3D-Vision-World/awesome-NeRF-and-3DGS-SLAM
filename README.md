@@ -568,7 +568,8 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - **TOM-GS**: Robust Thermal Odometry and Mapping with Depth-Guided Gaussian Splatting, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11776782)]
 - **DynaLite-GS**: Lightweight Dynamic 3DGS-SLAM in Resource-Constrained Scenarios via Decoupled Masking and Stochastic Backtracking, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11777272)]
 - **PI-EAT-SLAM**: Physics-Informed Edge-Aware Thermal Gaussian Splatting SLAM, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11777204)] [[Code](https://github.com/pi-eat-slam/PI-EAT-SLAM)] [[Website](https://pi-eat-slam.github.io/)]
-
+- Geometry-Aware Keyframe Selection for Efficient Gaussian Splatting SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.37444)]
+- **S3**: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.35174)]
 
 ### Multimodal Gaussian Splatting SLAM
 - **LIV-GaussMap**: LiDAR-Inertial-Visual Fusion for Real-time 3D Radiance Field Map Rendering, *RAL, 2024*. [[Paper](https://arxiv.org/pdf/2401.14857.pdf)] [[Code](https://github.com/sheng00125/LIV-GaussMap)]
