@@ -81,7 +81,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - From Perfect to Noisy World Simulation: Customizable Embodied Multi-modal Perturbations for SLAM Robustness Benchmarking, *arXiv, 2024*.[[Paper](https://arxiv.org/pdf/2406.16850)] [[Code](https://github.com/Xiaohao-Xu/SLAM-under-Perturbation)]
 - Evaluating Modern Approaches in 3D Scene Reconstruction: NeRF vs Gaussian-Based Methods, *arXiv, 2024*.[[Paper](https://arxiv.org/pdf/2408.04268)]
 - NeRF and Gaussian Splatting SLAM in the Wild, *arXiv, 2024*.[[Paper](https://arxiv.org/pdf/2412.03263)] [[Code](https://github.com/iis-esslingen/nerf-3dgs-benchmark)]
-- SLAM&Render: A Benchmark for the Intersection Between Neural Rendering, Gaussian Splatting and SLAM, *arXiv, 2025*.[[Paper](https://arxiv.org/pdf/2504.13713)] [[Website](https://samuel-cerezo.github.io/SLAM&Render)] [[Code](https://github.com/samuel-cerezo/SLAM-Render)]
+- SLAM&Render: A Benchmark for the Intersection Between Neural Rendering, Gaussian Splatting and SLAM, *IROS, 2025*.[[Paper](https://arxiv.org/pdf/2504.13713)] [[Website](https://samuel-cerezo.github.io/SLAM&Render)] [[Code](https://github.com/samuel-cerezo/SLAM-Render)]
 
 ## Tools
 
@@ -516,7 +516,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - **DynGS-SLAM**: dynamic-aware Gaussian splatting for robust dense SLAM, *Machine Vision and Applications, 2026*. [[Paper](https://link.springer.com/article/10.1007/s00138-026-01887-w)]
 - **Stipple**: Real-Time Incremental Gaussian Splatting with Visual-Inertial Tracking, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2608.00931)]
 - 3D Gaussian SLAM Based on Joint Source-Channel Coding and Multi-scale Constraints, *Transactions on Cognitive Communications and Networking, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11643232)]
-- EndoMD-SLAM: Endoscopic Gaussian Splatting SLAM under Optical Degradation with Memory and Static-Transient Decomposition, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2608.08949)] [[Website](https://endomd-slam.github.io/)]
+- EndoMD-SLAM: Endoscopic Gaussian Splatting SLAM under Optical Degradation with Memory and Static-Transient Decomposition, *IROS, 2026*. [[Paper](https://arxiv.org/pdf/2608.08949)] [[Website](https://endomd-slam.github.io/)]
 - Geometry-Aware Online Mapping for 3D Gaussian Splatting SLAM, *IROS, 2026*. [[Paper](https://arxiv.org/pdf/2608.14902)]
 - **G3M-SLAM**: Anchor-Guided Gaussian Memory for UAV-Oriented Dense SLAM with Representation-Level Submap Fusion, *Drones, 2026*. [[Paper](https://www.mdpi.com/2504-446X/10/8/628)]
 - Bridging the Gap Between Gaussian Splatting and SLAM: A Geometric-Gaussian Field-based Gaussian Splatting SLAM System, *arXiv, 2026*. [[Paper](https://ijcai-preprints.s3.us-west-1.amazonaws.com/2026/4484.pdf)]
@@ -528,7 +528,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - **ROGS-SLAM**: Real-time accurate object-level simultaneous localization and realistic mapping based on 3DGS, *Information Sciences, 2026*. [[Paper](https://www.sciencedirect.com/science/article/pii/S0020025526010261)]
 - **RoSe-SLAM**: Robust Semantic-Aware Gaussian Splatting SLAM from Dynamic Monocular Videos, *IROS, 2026*. [[Paper](https://arxiv.org/pdf/2608.29003)]
 - **LightSplat**: Real-Time High-Fidelity 3D Gaussian SLAM with Loop Closure, *IROS, 2026*. [[Paper](https://arxiv.org/pdf/2609.07274)]
-- **PanoGS-SLAM**: Panoramic 3D Gaussian Splatting SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2609.07274)]
+- **PanoGS-SLAM**: Panoramic 3D Gaussian Splatting SLAM, *IROS, 2026*. [[Paper](https://arxiv.org/pdf/2609.07274)]
 - **SCOUT-SLAM**: Structurally-Coupled Dual Uncertainty-Aware 3DGS SLAM in the Wild, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2609.14634)] [[Code](https://github.com/kumaran-3527/SCOUT-SLAM)]
 - **VGGT-GS SLAM**: Uncalibrated Monocular Gaussian Splatting SLAM with Feed-Forward Priors, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2609.19628)]
 - **RawSLAM**: Online HDR Gaussian SLAM from Linear Radiance, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2609.20589)]
@@ -562,6 +562,13 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - **DPGS-SLAM**: Diffusion-Prior and Provenance-Aware Monocular Gaussian Splatting SLAM for Dynamic Visual Sensing, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.12038)]
 - **GEMOR-GS**: Global Extrinsic-calibration-refined Mapping and Online Relocalization for 3D Gaussian-Splatting SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.13528)] [[Code](https://github.com/Vector-4D/gemor-gs)]
 - **VCS-SLAM**: Visibility-Consistent Semantic Fusion for 3D Gaussian SLAM, *RAL, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11802869)] [[Code](https://github.com/jhakrraman/VCS-SLAM)] [[Website](https://jhakrraman.github.io/VCS-SLAM/)]
+- **MC2GS-SLAM**: Monocular Confidence-Aware Gaussian Splatting SLAM with Continuous Photorealistic Mapping, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11776560)]
+- **EventGS**: Event-based 3D Gaussian Splatting SLAM with Diffusion Model, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11776374)]
+- GEM-SLAM: Geometry-Enhanced Monocular Gaussian Splatting SLAM with Scale Governance and Trust-Region Feedback, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11776069)]
+- **TOM-GS**: Robust Thermal Odometry and Mapping with Depth-Guided Gaussian Splatting, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11776782)]
+- **DynaLite-GS**: Lightweight Dynamic 3DGS-SLAM in Resource-Constrained Scenarios via Decoupled Masking and Stochastic Backtracking, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11777272)]
+- **PI-EAT-SLAM**: Physics-Informed Edge-Aware Thermal Gaussian Splatting SLAM, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11777204)] [[Code](https://github.com/pi-eat-slam/PI-EAT-SLAM)] [[Website](https://pi-eat-slam.github.io/)]
+
 
 ### Multimodal Gaussian Splatting SLAM
 - **LIV-GaussMap**: LiDAR-Inertial-Visual Fusion for Real-time 3D Radiance Field Map Rendering, *RAL, 2024*. [[Paper](https://arxiv.org/pdf/2401.14857.pdf)] [[Code](https://github.com/sheng00125/LIV-GaussMap)]
@@ -600,7 +607,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - **GSO-SLAM**: Bidirectionally Coupled Gaussian Splatting and Direct Visual Odometry, *RAL, 2026*. [[Paper](https://ieeexplore.ieee.org/document/11417421)] [[Code](https://github.com/Lab-of-AI-and-Robotics/GSO-SLAM)]
 - **VBGS-SLAM**: Variational Bayesian Gaussian Splatting Simultaneous Localization and Mapping, *ICRA, 2026*. [[Paper](https://arxiv.org/pdf/2604.02696)]
 - **Flash-Mono**: Feed-Forward Accelerated Gaussian Splatting Monocular SLAM, *ICLR, 2026*. [[Paper](https://arxiv.org/pdf/2604.03092)] [[Website](https://victkk.github.io/flash-mono/)]
-- **MonoEM-GS**: Monocular Expectation–Maximization Gaussian Splatting SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2604.10593)]
+- **MonoEM-GS**: Monocular Expectation–Maximization Gaussian Splatting SLAM, *IROS, 2026*. [[Paper](https://arxiv.org/pdf/2604.10593)]
 - **RMGS-SLAM**: Real-time Multi-sensor Gaussian Splatting SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2604.12942)]
 - **GGD-SLAM**: Monocular 3DGS SLAM Powered by Generalizable Motion Model for Dynamic Environments, *ICRA, 2026*. [[Paper](https://arxiv.org/pdf/2604.12837)]
 - **ReefMapGS**: Enabling Large-Scale Underwater Reconstruction by Closing the Loop Between Multimodal SLAM and Gaussian Splatting, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2604.11992)] [[Website](https://reefmapgs.github.io/)]
@@ -618,6 +625,8 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - **DUAL-GS**: Dynamic-Uncertainty-Aware Gaussian SLAM for Mobile Robots With LiDAR-Inertial-Camera Fusion, *TMC, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11805938)]
 - **GOLD-SLAM**: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.32335)] [[Code](https://github.com/InSAI-Lab/GOLD-SLAM)] [[Website](https://insailab.org/GOLD-SLAM/)]
 - LiDAR-anchored depth supervision and dual-map refinement for Gaussian Splatting SLAM, *Measurement, 2026*. [[Paper](https://www.sciencedirect.com/science/article/pii/S0263224126036699)]
+- **HybridSplat**: Underwater Dense SLAM via Visual-Acoustic Fusion and Physics-Informed 3D Gaussian Splatting, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11777184)]
+- Large-Scale 3D Gaussian Splatting SLAM with GNSS-INS-Visual Fusion, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11777422)]
 
 ### LiDAR-based Gaussian Splatting SLAM
 
@@ -733,7 +742,8 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - **Splat-CBF**: Safe Next-Best-View Control in 3D Gaussian-Splat Maps, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2609.23100)]
 - Uncertainty-Guided Active Gaussian Reconstruction with Explicit-Implicit Fusion, *arXiv, 2026*. [[Paper](https://openreview.net/pdf?id=HlnpgwoXH3)]
 - **TRACE**: Privacy-Preserving Next-Best-View Selection over Distributed 3D Gaussian-Splat Maps, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2610.00822)]
-- 2DGS-Planner: Rasterization-based Path Planning in 2D Gaussian Splatting Map, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2610.11752)] [[Website](https://2dgs-planner.github.io/)] 
+- **2DGS-Planner**: Rasterization-based Path Planning in 2D Gaussian Splatting Map, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2610.11752)] [[Website](https://2dgs-planner.github.io/)]
+- Go Far, Look Less: Active Multi-Room Reconstruction with Persistent Goals and Selective Views, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.30802)] [[Website](https://roamgs.github.io/)]
 
 ### Localization
 
