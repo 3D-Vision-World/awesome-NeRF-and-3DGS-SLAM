@@ -267,6 +267,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - Implicit Point-to-Voxel LiDAR-IMU SLAM, *TASE, 2026*. [[Paper](https://ieeexplore.ieee.org/document/11480788)]
 - Decomposition of Neural Discrete Representations for Efficient LiDAR Odometry and Mapping, *TPAMI, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11668630)]
 - **LIN-SLAM**: Lightweight LiDAR–Inertial Neural SLAM for Real-Time Onboard Navigation, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2610.21199)]
+- **SDF-BA**: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.38137)]
 
 
 ### Multimodal NeRF SLAM
