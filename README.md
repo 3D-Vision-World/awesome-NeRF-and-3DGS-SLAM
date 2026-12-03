@@ -746,6 +746,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - **TRACE**: Privacy-Preserving Next-Best-View Selection over Distributed 3D Gaussian-Splat Maps, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2610.00822)]
 - **2DGS-Planner**: Rasterization-based Path Planning in 2D Gaussian Splatting Map, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2610.11752)] [[Website](https://2dgs-planner.github.io/)]
 - Go Far, Look Less: Active Multi-Room Reconstruction with Persistent Goals and Selective Views, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.30802)] [[Website](https://roamgs.github.io/)]
+- ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.04350)] [[Website](https://stevenlk.xyz/activebench)]
 
 ### Localization
 
