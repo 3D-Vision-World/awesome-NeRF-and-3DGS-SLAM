@@ -572,6 +572,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - Geometry-Aware Keyframe Selection for Efficient Gaussian Splatting SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.37444)]
 - **S3**: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.35174)]
 - Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.06255)] [[Code](https://github.com/iit-DLSLab/CR-GS-SLAM)] 
+- **PhysMap**: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.01495)] [[Code](https://github.com/Lab-of-AI-and-Robotics/PhysMap)] [[Website](https://lab-of-ai-and-robotics.github.io/PhysMap/)]
 
 ### Multimodal Gaussian Splatting SLAM
 - **LIV-GaussMap**: LiDAR-Inertial-Visual Fusion for Real-time 3D Radiance Field Map Rendering, *RAL, 2024*. [[Paper](https://arxiv.org/pdf/2401.14857.pdf)] [[Code](https://github.com/sheng00125/LIV-GaussMap)]
@@ -726,7 +727,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 * Multimodal LLM Guided Exploration and Active Mapping using Fisher Information, *ICCV, 2025*. [[Paper](https://arxiv.org/pdf/2410.17422)]
 * Next Best Sense: Guiding Vision and Touch with FisherRF for 3D Gaussian Splatting, *arXiv, 2024*. [[Paper](https://arxiv.org/pdf/2410.04680)]
 * Understanding while Exploring: Semantics-driven Active Mapping, *NIPS, 2024*. [[Paper](https://arxiv.org/pdf/2506.00225)]
-* **LAMP**: Implicit Language Map for Robot Navigation, *RAL, 2025*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11197901)]
+* **LAMP**: Implicit Language Map for Robot Navigation, *RAL, 2025*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11197901)] [[arXiv](https://arxiv.org/pdf/2602.11862)] [[Website](https://lab-of-ai-and-robotics.github.io/LAMP/)]
 * Understanding while Exploring: Semantics-driven Active Mapping, *NIPS, 2025*. [[Paper](https://openreview.net/pdf?id=RkHUDvy9QR)]
 * **Opt3DGS:** Optimizing 3D Gaussian Splatting with Adaptive Exploration and Curvature-Aware Exploitation, *AAAI, 2026*. [[Paper](https://arxiv.org/pdf/2511.13571)]
 * **SplatSearch**: Instance Image Goal Navigation for Mobile Robots using 3D Gaussian Splatting and Diffusion Models, *arXiv, 2025*. [[Paper](https://arxiv.org/pdf/2511.12972)] [[Website](https://splat-search.github.io/)]
@@ -748,6 +749,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - **2DGS-Planner**: Rasterization-based Path Planning in 2D Gaussian Splatting Map, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2610.11752)] [[Website](https://2dgs-planner.github.io/)]
 - Go Far, Look Less: Active Multi-Room Reconstruction with Persistent Goals and Selective Views, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.30802)] [[Website](https://roamgs.github.io/)]
 - ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.04350)] [[Website](https://stevenlk.xyz/activebench)]
+- Training-Free Target-Aware Refinement of 3D Gaussian Language Map, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2610.21619)] [[Website](https://lab-of-ai-and-robotics.github.io/target-aware-langmap/)]
 
 ### Localization
 
