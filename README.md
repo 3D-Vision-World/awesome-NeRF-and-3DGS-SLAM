@@ -574,6 +574,8 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.06255)] [[Code](https://github.com/iit-DLSLab/CR-GS-SLAM)] 
 - **PhysMap**: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.01495)] [[Code](https://github.com/Lab-of-AI-and-Robotics/PhysMap)] [[Website](https://lab-of-ai-and-robotics.github.io/PhysMap/)]
 - **EventGS-SLAM**: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.06921)] [[Code](https://github.com/dtc111111/EventGS-SLAM)]
+- **InRaST**: Accelerating Gaussian-Splatting SLAM with In-Rasteriser Second-Order Tracking, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.10725)] [[Website](https://haichuan.evenrobot.com/blog/inrast/)]
+- RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.11255)] [[Website](https://machineperceptionlab.github.io/FlowPlanar-SLAM-Project/)] [[Code](https://github.com/pengchongH/FlowPlanar-SLAM)]
 
 ### Multimodal Gaussian Splatting SLAM
 - **LIV-GaussMap**: LiDAR-Inertial-Visual Fusion for Real-time 3D Radiance Field Map Rendering, *RAL, 2024*. [[Paper](https://arxiv.org/pdf/2401.14857.pdf)] [[Code](https://github.com/sheng00125/LIV-GaussMap)]
