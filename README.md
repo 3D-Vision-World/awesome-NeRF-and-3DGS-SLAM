@@ -576,6 +576,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - **EventGS-SLAM**: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.06921)] [[Code](https://github.com/dtc111111/EventGS-SLAM)]
 - **InRaST**: Accelerating Gaussian-Splatting SLAM with In-Rasteriser Second-Order Tracking, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.10725)] [[Website](https://haichuan.evenrobot.com/blog/inrast/)]
 - RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.11255)] [[Website](https://machineperceptionlab.github.io/FlowPlanar-SLAM-Project/)] [[Code](https://github.com/pengchongH/FlowPlanar-SLAM)]
+- **DrawSplat**: Atlanta World-Guided Implicit Gaussian SLAM for Indoor Reconstruction, *TCSVT, 2026*. [[Paper](https://arxiv.org/pdf/2610.41602)]
 
 ### Multimodal Gaussian Splatting SLAM
 - **LIV-GaussMap**: LiDAR-Inertial-Visual Fusion for Real-time 3D Radiance Field Map Rendering, *RAL, 2024*. [[Paper](https://arxiv.org/pdf/2401.14857.pdf)] [[Code](https://github.com/sheng00125/LIV-GaussMap)]
@@ -626,7 +627,6 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - **AquaFlow**: A Monocular Gaussian Splatting SLAM for Underwater Streaming Reconstruction, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2608.22906)]
 - **CGS-SLAM**: Collaborative Gaussian Splatting based SLAM for Multi-Agent Reconstruction, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2608.26868)]
 - **TCGSplat**: Temporal Confidence Guided 3D Gaussian Splatting for RGB-D SLAM, *arXiv, 2026*. [[Paper](https://assets-eu.researchsquare.com/files/rs-10579135/v1_covered_02483fc4-e5ab-4eca-b718-949ed0e05d3d.pdf?c=1787622981)] [[Code](https://github.com/gxcguxen/TCGSplat)]
-- **DrawSplat**: Atlanta World-Guided Implicit Gaussian SLAM for Indoor Reconstruction, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2610.41602)]
 - **DRG-SLAM**: Dynamic-Aware Gaussian Splatting SLAM for RGB-D Scenes, *RAL, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11753973)]
 - **Facet-SLAM**: Real-Time Triangle Splatting SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.23935)] [[Code](https://github.com/edward62740/Facet-SLAM)] [[Website](https://edward62740.github.io/facetslam/)]
 - **DUAL-GS**: Dynamic-Uncertainty-Aware Gaussian SLAM for Mobile Robots With LiDAR-Inertial-Camera Fusion, *TMC, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11805938)]
