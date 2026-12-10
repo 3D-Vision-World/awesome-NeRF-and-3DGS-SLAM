@@ -753,6 +753,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - Go Far, Look Less: Active Multi-Room Reconstruction with Persistent Goals and Selective Views, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.30802)] [[Website](https://roamgs.github.io/)]
 - ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.04350)] [[Website](https://stevenlk.xyz/activebench)]
 - Training-Free Target-Aware Refinement of 3D Gaussian Language Map, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2610.21619)] [[Website](https://lab-of-ai-and-robotics.github.io/target-aware-langmap/)]
+- **DUO**: Detailing Unknown Objects via Active Mapping on Online Semantic Gaussian Splatting, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.14840)] [[Website](https://rvp-group.github.io/duo-detailing-unknown-objects/)]
 
 ### Localization
 
