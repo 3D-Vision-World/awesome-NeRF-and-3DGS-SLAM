@@ -580,6 +580,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - **DrawSplat**: Atlanta World-Guided Implicit Gaussian SLAM for Indoor Reconstruction, *TCSVT, 2026*. [[Paper](https://arxiv.org/pdf/2610.41602)]
 - **MPGS-SLAM**: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.33696)]
 - **HistGeo-SLAM**: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.34292)]
+- **HyViGS-SLAM**: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.41122)] [[Website](https://geneta2580.github.io/HyViGS-SLAM.io/)] [[Code](https://github.com/Geneta2580/HyViGS-SLAM)]
 
 ### Multimodal Gaussian Splatting SLAM
 - **LIV-GaussMap**: LiDAR-Inertial-Visual Fusion for Real-time 3D Radiance Field Map Rendering, *RAL, 2024*. [[Paper](https://arxiv.org/pdf/2401.14857.pdf)] [[Code](https://github.com/sheng00125/LIV-GaussMap)]
