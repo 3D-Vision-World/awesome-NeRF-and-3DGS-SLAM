@@ -583,6 +583,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - **HistGeo-SLAM**: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.34292)]
 - **HyViGS-SLAM**: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.41122)] [[Website](https://geneta2580.github.io/HyViGS-SLAM.io/)] [[Code](https://github.com/Geneta2580/HyViGS-SLAM)]
 - Rethinking Densification in Gaussian SLAM: A Stationary Sampling Perspective, *WACV, 2027*. [[Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Cheng_Rethinking_Densification_in_Gaussian_SLAM_A_Stationary_Sampling_Perspective_WACV_2027_paper.pdf)]
+- **PanoGS-SLAM**: Globally Consistent 3D Gaussian SLAM for Panoramic Streams, *AAAI, 2027*. [[Paper](https://arxiv.org/pdf/2612.34292)] [[Website](https://willlan.github.io/PanoGS-SLAM/)] [[Code](https://github.com/WillLan/PanoGS-SLAM)]
 
 ### Multimodal Gaussian Splatting SLAM
 - **LIV-GaussMap**: LiDAR-Inertial-Visual Fusion for Real-time 3D Radiance Field Map Rendering, *RAL, 2024*. [[Paper](https://arxiv.org/pdf/2401.14857.pdf)] [[Code](https://github.com/sheng00125/LIV-GaussMap)]
