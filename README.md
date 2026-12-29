@@ -238,6 +238,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - **KN-LIO**: Kinematics and Neural Field Coupled LiDAR-Inertial Odometry, *TIP, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11715968/)] [[Code](https://github.com/peterWon/KN-LIO)]
 - **OpenICE-SLAM**: Open-Set Neural Implicit Encoding for Semantic SLAMy, *arXiv, 2026*. [[Paper](https://isotta-magistrali.github.io/projects_folder/OpenICE-SLAM.pdf)]
 - **MiND-SLAM**: A Microcontroller-deployable Neural Dense SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.30703)]
+- **LEIN-SLAM**: Leveraging Near-Field Lighting and Edge Features for Implicit Neural SLAM in Endoscopic Sequences, *TMI, 2026*. [[Paper](https://ieeexplore.ieee.org/document/11841892/)]
 
 ---
 
@@ -472,7 +473,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 - Thermal Odometry and Dense Mapping using Learned Odometry and Gaussian Splatting, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2602.07493)]
 - Dense SLAM using 3D Gaussian Splatting with IMU and Geometric Constraints, *IOTJ, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11381421)]
 - **GPR-GSLAM**: Gaussian Process Regression–Enhanced Real-Time RGB-D SLAM Using Gaussian Splatting, *RAL, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11396014)]
-- **NRGS-SLAM**: Monocular Non-Rigid SLAM for Endoscopy via Deformation-Aware 3D Gaussian Splatting, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2602.17182)]
+- **NRGS-SLAM**: Monocular Non-Rigid SLAM for Endoscopy via Deformation-Aware 3D Gaussian Splatting, *TRO, 2026*. [[Paper](https://arxiv.org/pdf/2602.17182)]
 - **RU4D-SLAM**: Reweighting Uncertainty in Gaussian Splatting SLAM for 4D Scene Reconstruction, *CVPR 2026 Findings Track, 2026*. [[Paper](https://arxiv.org/pdf/2602.20807)] [[Website](https://ru4d-slam.github.io/)] [[Code](https://github.com/CNU-Bot-Group/ru4dslam)]
 - **EAGS-SLAM**: Edge-Assisted Gaussian Splatting SLAM, *IEEE Sensors Journal, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11397266)] [[Website](https://endermands.github.io/EAGSSLAM/)] [[Code](https://github.com/EnderMandS/EAGS-SLAM)]
 - **DAGS-SLAM**: Dynamic-Aware 3DGS SLAM via Spatiotemporal Motion Probability and Uncertainty-Aware Scheduling, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2602.21644)]
