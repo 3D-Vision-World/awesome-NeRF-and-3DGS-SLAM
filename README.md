@@ -86,6 +86,7 @@ For an overview of 3D Gaussian Splatting papers, checkout the Repository ([aweso
 ## Tools
 
 - splatreg: splat-to-splat SE(3)/Sim(3) registration + multi-splat pose-graph bundle adjustment (loop-consistent submap alignment for 3DGS SLAM). `pip install splatreg`. [[Code](https://github.com/Archerkattri/splatreg)] [[Docs](https://archerkattri.github.io/splatreg/)]
+- PLY Header Inspector: reads PLY, OBJ, STL and glTF headers locally in the browser (nothing is uploaded); detects 3DGS splat PLYs and reports splat count, spherical harmonics degree and vertex stride, handy for checking GS-SLAM map exports. [[Website](https://blenderapi.com/render-glossary/geometry/3d-file-formats)]
 
 ## Tutorials and Workshops
 
